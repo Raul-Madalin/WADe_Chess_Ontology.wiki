@@ -1,1 +1,3 @@
-Welcome to the WADe_ImagineAlpacas wiki!
+# Project Progress
+
+This page tracks the changes and improvements made to the project.
