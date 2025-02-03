@@ -1,4 +1,3 @@
-# Project Progress
 This page tracks the changes and improvements made to the project.
 
 ## Current status (Feb 3, 2025)
