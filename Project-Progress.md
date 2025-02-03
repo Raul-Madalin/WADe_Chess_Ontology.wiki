@@ -86,3 +86,7 @@ This page tracks the changes and improvements made to the project.
 ## Initial Commit
 - **Initial commit** (Nov 3, 2024)  
   Project initialization with base files and configuration.
+
+---
+
+**Tags:** `project`, `infoiasi`, `wade`, `web`
